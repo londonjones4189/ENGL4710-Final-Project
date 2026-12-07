@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A digital edition of a book, presented page by page.">
+    <title> ENGL4710 Final Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-layout">
+      <aside class="site-sidebar">
+        <nav aria-label="Table of contents">
+          <h2 class="page-list-title">On this page</h2>
+          <ul class="toc-list">
+            <li><a class="toc-link" href="#project-introduction">Introduction</a></li>
+            <li><a class="toc-link" href="#bookstore">The Bookstore</a></li>
+            <li><a class="toc-link" href="#interview-with-amy">Interview with Amy</a></li>
+            <li><a class="toc-link" href="#first-traces">First Traces</a></li>
+            <li><a class="toc-link" href="#book-pages">The Book</a></li>
+          </ul>
+          <h2 class="page-list-title book-pages-list-title">Book pages</h2>
+          <ol id="page-list"></ol>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <div class="intro" id="project-introduction">
+          <h1 class="title">Adventures of a Piece of You</h1>
+          <section class="site-subtitle" aria-label="Project statement">
+            <p>Stepping into the bookstore, I let my fingers roam free. They graze the covers on the bestseller table, brush the spines in the romance section, tug at the totes hanging by the stairs, and finally settle on a few contenders. They trace the words on inner sleeves, flip through pages, turn books over to read the backs. Three books are picked up and put down before I land on “Give Me More to Immortalize”.</p>
+            <p>It's the spine that draws me in. There's no title on it, only a date of publication, as if the time and place were the most important things for the world to know. I pick it up, read the hot pink title, and flip through it page by page until I'm sure it checks every box.</p>
+            <p>It's only when the book is tucked into my bag that I start to wonder what my fingers left behind on all the others they touched. And how many readers who flipped through this one am I now carrying home? Am I carrying you? A crumb from your bagel. A strand of hair pressed between pages. A smudge of lip gloss from your thumb after a touch-up. A trace of water from hands you'd just washed.</p>
+            <p>That's the journey I hope to follow with this project. What’s the path a piece of you takes through a book? It begins on the shelf, passing from one stranger's hands to the next, but it doesn't end at the register. Once I take the book home and read it, I add my own pieces to the ones before me (maybe some of the pieces even belong to you).</p>
+            <p>Books change us after we read them. But is the change mutual? What do we leave in a book, and what does it mean that part of us stays behind?</p>
+          </section>
+        </div>
+
+        <section class="bookstore" id="bookstore" aria-labelledby="bookstore-heading">
+          <h1 id="bookstore-heading">Location 1: The Bookstore</h1>
+          <p>To trace this journey, I have to start at the beginning: the strangers who picked up this exact copy of Give Me More to Immortalize before me. Tracking them down would be nearly impossible. Due to this I interviewed my good friend Amy instead about what she does when she picks up a book. Her answers became my guide for a first pass through the book, searching its pages for human traces and wondering how they impact the story.</p>
+          <section class="interview-section" id="interview-with-amy" aria-labelledby="interview-heading">
+            <h2 id="interview-heading">Interview with Amy</h2>
+            <a class="transcript-download" href="files/Interview%20with%20Amy%20Transcript.pdf" download="Interview with Amy Transcript.pdf">Full Transcript Here</a>
+            <p>During my interview with Amy, I asked how often she visits a bookstore or library to choose a book. She said she goes a couple of times a year to each. I then asked whether she enters the bookstore with a particular title in mind.</p>
+            <blockquote class="interview-quote">
+              <p class="interview-timestamp">[00:01:18] Amy:</p>
+              <p>I feel like it depends on my mood. If I'm there to just generally browse, I'll look at any title. I'll look more for genre. But when I go in person, I'm more browsing. When I just want a book, I often get it online because of convenience. But when I'm in person, I will browse and look in the different aisles and shelves.</p>
+            </blockquote>
+            <p>Like me, Amy goes into bookstores without a specific title in mind, browsing somewhat aimlessly. I then asked what draws her to pick up a particular book within a genre. She said she is first drawn by the title and cover. To narrow her choices, she explained her process:</p>
+            <blockquote class="interview-quote">
+              <p class="interview-timestamp">[00:04:11] Amy:</p>
+              <p>When I'm just browsing for a book, if I'm not going in to buy a specific title, I'll look at the back or the inner sleeve where the plot description is. Based on that, if I'm intrigued and immediately drawn to the book, I'll probably just buy it. But if I'm only slightly intrigued and not sure about it, I'll read the first few pages or the first chapter, depending on the length, especially if I have the time. When I'm browsing, I usually do.</p>
+            </blockquote>
+            <p>Again like me, Amy reads the first few pages of a book when she is unsure about it, and she checks the back cover and inner sleeve first. I kept these behaviors in mind as I searched for human traces in the books.</p>
+          </section>
+          <section class="bookstore-subsection" id="first-traces" aria-labelledby="first-traces-heading">
+            <h2 id="first-traces-heading">First Traces</h2>
+            <p>Following Amy's browsing habits, I began looking through the book for marks and objects that previous readers may have left behind. Each trace offers a small clue about the book's journey from one reader to another.</p>
+          </section>
+        </section>
+
+        <section class="reader" id="book-pages" aria-label="Book reader">
+          <article class="book-page" aria-live="polite">
+            <p class="page-kicker" id="page-kicker"></p>
+            <h1 id="page-title"></h1>
+            <div class="page-content" id="page-content"></div>
+            <nav class="page-controls" aria-label="Page navigation">
+              <button id="previous-page" type="button">← Previous</button>
+              <span id="page-status"></span>
+              <button id="next-page" type="button">Next →</button>
+            </nav>
+          </article>
+        </section>
+
+        <footer class="site-footer">
+          <p>ENGL4710 · Final project</p>
+        </footer>
+      </main>
+    </div>
+
+    <script id="tei-pages" type="application/xml">
+      <teiPages>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 1</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="1">
+            <head>Page 1</head>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.</p>
+            <p>Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris.</p>
+            <p>Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 2</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="2">
+            <head>Page 2</head>
+            <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+            <p>Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor.</p>
+            <p>Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 3</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="3">
+            <head>Page 3</head>
+            <p>Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor.</p>
+            <p>Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa.</p>
+            <p>Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 4</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="4">
+            <head>Page 4</head>
+            <p>Etiam ultrices. Suspendisse in justo eu magna luctus suscipit. Sed lectus.</p>
+            <p>Integer euismod lacus luctus magna. Quisque cursus, metus vitae pharetra auctor.</p>
+            <p>Sem massa mattis sem, at interdum magna augue eget diam. Vestibulum ante ipsum.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 5</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="5">
+            <head>Page 5</head>
+            <p>In posuere eleifend odio. Quisque semper augue mattis wisi. Maecenas ligula.</p>
+            <p>Donec leo, vivamus fermentum nibh in augue praesent a lacus at urna congue rutrum.</p>
+            <p>Quisque dictum integer nisl risus, sagittis convallis, rutrum id, elementum congue.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 6</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="6">
+            <head>Page 6</head>
+            <p>Fusce aliquam, nisl eget convallis ultricies, tellus urna aliquam massa.</p>
+            <p>Quisque id mi. Ut tincidunt tincidunt erat. Etiam feugiat lorem non metus.</p>
+            <p>Vestibulum dapibus nunc ac augue. Curabitur vestibulum aliquam leo.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 7</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="7">
+            <head>Page 7</head>
+            <p>Praesent congue erat at massa. Sed cursus turpis vitae tortor.</p>
+            <p>Donec posuere vulputate arcu. Phasellus accumsan cursus velit.</p>
+            <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 8</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="8">
+            <head>Page 8</head>
+            <p>Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede.</p>
+            <p>Aliquam erat volutpat. Vestibulum fringilla pede sit amet augue.</p>
+            <p>In turpis. Pellentesque posuere. Praesent turpis. Aenean posuere, tortor sed cursus feugiat.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 9</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="9">
+            <head>Page 9</head>
+            <p>Morbi mattis ullamcorper velit. Phasellus gravida semper nisi.</p>
+            <p>Nullam vel sem. Pellentesque libero tortor, tincidunt et, tincidunt eget, semper nec, quam.</p>
+            <p>Sed hendrerit. Morbi ac felis. Nunc egestas, augue at pellentesque laoreet.</p>
+          </div></body></text>
+        </TEI>
+        <TEI xmlns="http://www.tei-c.org/ns/1.0">
+          <teiHeader>
+            <fileDesc>
+              <titleStmt><title>Page 10</title></titleStmt>
+              <publicationStmt><p>Placeholder digital edition.</p></publicationStmt>
+              <sourceDesc><p>Placeholder text for the ENGL4710 project.</p></sourceDesc>
+            </fileDesc>
+          </teiHeader>
+          <text><body><div type="page" n="10">
+            <head>Page 10</head>
+            <p>Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante.</p>
+            <p>Etiam sit amet orci eget eros faucibus tincidunt. Duis leo. Sed fringilla mauris sit amet nibh.</p>
+            <p>Donec sodales sagittis magna. Sed consequat, leo eget bibendum sodales.</p>
+          </div></body></text>
+        </TEI>
+      </teiPages>
+    </script>
+  </body>
+</html>
