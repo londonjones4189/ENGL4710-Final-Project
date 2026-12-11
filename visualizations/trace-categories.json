@@ -1,0 +1,127 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
+  "config": {
+    "view": {
+      "continuousHeight": 300,
+      "continuousWidth": 300
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "category": "Stain / discoloration",
+        "count": 5,
+        "stage": "Before register"
+      },
+      {
+        "category": "Writing / annotation",
+        "count": 0,
+        "stage": "Before register"
+      },
+      {
+        "category": "Debris / foreign material",
+        "count": 1,
+        "stage": "Before register"
+      },
+      {
+        "category": "Physical wear",
+        "count": 1,
+        "stage": "Before register"
+      },
+      {
+        "category": "Stain / discoloration",
+        "count": 5,
+        "stage": "After reading"
+      },
+      {
+        "category": "Writing / annotation",
+        "count": 6,
+        "stage": "After reading"
+      },
+      {
+        "category": "Debris / foreign material",
+        "count": 0,
+        "stage": "After reading"
+      },
+      {
+        "category": "Physical wear",
+        "count": 1,
+        "stage": "After reading"
+      }
+    ]
+  },
+  "encoding": {
+    "color": {
+      "field": "stage",
+      "scale": {
+        "domain": [
+          "Before register",
+          "After reading"
+        ],
+        "range": [
+          "#d94685",
+          "#155eef"
+        ]
+      },
+      "title": "Observation",
+      "type": "nominal"
+    },
+    "tooltip": [
+      {
+        "field": "stage",
+        "title": "Observation",
+        "type": "nominal"
+      },
+      {
+        "field": "category",
+        "title": "Trace category",
+        "type": "nominal"
+      },
+      {
+        "field": "count",
+        "title": "Category tags",
+        "type": "quantitative"
+      }
+    ],
+    "x": {
+      "axis": {
+        "labelAngle": -15
+      },
+      "field": "category",
+      "sort": [
+        "Stain / discoloration",
+        "Writing / annotation",
+        "Debris / foreign material",
+        "Physical wear"
+      ],
+      "title": null,
+      "type": "nominal"
+    },
+    "xOffset": {
+      "field": "stage",
+      "sort": [
+        "Before register",
+        "After reading"
+      ],
+      "type": "nominal"
+    },
+    "y": {
+      "field": "count",
+      "scale": {
+        "domain": [
+          0,
+          6
+        ],
+        "nice": false
+      },
+      "title": "Category tags",
+      "type": "quantitative"
+    }
+  },
+  "height": 280,
+  "mark": {
+    "type": "bar"
+  },
+  "title": "Recorded trace categories",
+  "width": 620
+}

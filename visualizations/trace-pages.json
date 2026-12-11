@@ -1,0 +1,198 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
+  "config": {
+    "view": {
+      "continuousHeight": 300,
+      "continuousWidth": 300
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "mark": "Pink ink smudge and pink smudges along the bottom of the page",
+        "page": 1,
+        "reported_pages": "1",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Yellow smear",
+        "page": 4,
+        "reported_pages": "4",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Small orange dots",
+        "page": 8,
+        "reported_pages": "8",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Small orange dots",
+        "page": 10,
+        "reported_pages": "10",
+        "stage": "Before register"
+      },
+      {
+        "mark": "White crumbs between the spine",
+        "page": 12,
+        "reported_pages": "12\u201313",
+        "stage": "Before register"
+      },
+      {
+        "mark": "White crumbs between the spine",
+        "page": 13,
+        "reported_pages": "12\u201313",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Small orange dots",
+        "page": 15,
+        "reported_pages": "15\u201316",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Small orange dots",
+        "page": 16,
+        "reported_pages": "15\u201316",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Mark as if paper was scratched",
+        "page": 43,
+        "reported_pages": "43",
+        "stage": "Before register"
+      },
+      {
+        "mark": "Faint wet-like blob",
+        "page": 7,
+        "reported_pages": "7",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Yellow smear",
+        "page": 10,
+        "reported_pages": "10",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Pencil annotation",
+        "page": 11,
+        "reported_pages": "11",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Pencil annotation; brown dots",
+        "page": 17,
+        "reported_pages": "17",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Brown dots",
+        "page": 18,
+        "reported_pages": "18",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Pencil annotation",
+        "page": 19,
+        "reported_pages": "19",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Metamorphosis underlined",
+        "page": 20,
+        "reported_pages": "20",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Pencil annotation",
+        "page": 23,
+        "reported_pages": "23",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Orange dot; faint orange streak",
+        "page": 29,
+        "reported_pages": "29",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Puppy-dog corner crease",
+        "page": 31,
+        "reported_pages": "31",
+        "stage": "After reading"
+      },
+      {
+        "mark": "Pencil annotation",
+        "page": 43,
+        "reported_pages": "43",
+        "stage": "After reading"
+      }
+    ]
+  },
+  "encoding": {
+    "color": {
+      "field": "stage",
+      "scale": {
+        "domain": [
+          "Before register",
+          "After reading"
+        ],
+        "range": [
+          "#d94685",
+          "#155eef"
+        ]
+      },
+      "title": "Observation",
+      "type": "nominal"
+    },
+    "tooltip": [
+      {
+        "field": "stage",
+        "title": "Observation",
+        "type": "nominal"
+      },
+      {
+        "field": "reported_pages",
+        "title": "Listed page(s)",
+        "type": "nominal"
+      },
+      {
+        "field": "mark",
+        "title": "Recorded trace",
+        "type": "nominal"
+      }
+    ],
+    "x": {
+      "axis": {
+        "tickMinStep": 5
+      },
+      "field": "page",
+      "scale": {
+        "domain": [
+          1,
+          43
+        ]
+      },
+      "title": "Book page",
+      "type": "quantitative"
+    },
+    "y": {
+      "field": "stage",
+      "sort": [
+        "Before register",
+        "After reading"
+      ],
+      "title": null,
+      "type": "nominal"
+    }
+  },
+  "height": 120,
+  "mark": {
+    "opacity": 0.85,
+    "size": 110,
+    "type": "circle"
+  },
+  "title": "Trace locations across the book",
+  "width": 620
+}

@@ -3,10 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A digital edition of a book, presented page by page.">
-    <title> ENGL4710 Final Project</title>
+    <meta name="description" content="An exploration of human traces left in a book before and after reading.">
+    <title>Adventures of a Piece of You</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+    <script src="visualizations.js" defer></script>
   </head>
   <body>
     <div class="site-layout">
@@ -15,14 +18,22 @@
           <h2 class="page-list-title">On this page</h2>
           <ul class="toc-list">
             <li><a class="toc-link" href="#project-introduction">Introduction</a></li>
-            <li><a class="toc-link" href="#bookstore">The Bookstore</a></li>
-            <li><a class="toc-link" href="#interview-with-amy">Interview with Amy</a></li>
-            <li><a class="toc-link" href="#first-traces">First Traces</a></li>
-            <li><a class="toc-link" href="#materials-and-reasons">Materials and Reasons</a></li>
-            <li><a class="toc-link" href="#book-pages">The Book</a></li>
+            <li class="toc-group">
+              <a class="toc-link" href="#bookstore">The Bookstore</a>
+              <ul class="toc-sublist">
+                <li><a class="toc-link" href="#interview-with-amy">Interview with Amy</a></li>
+                <li><a class="toc-link" href="#first-traces">Human Traces Before the Register</a></li>
+                <li><a class="toc-link" href="#observations">Observations</a></li>
+              </ul>
+            </li>
+            <li class="toc-group">
+              <a class="toc-link" href="#the-reader-heading">The Reading</a>
+              <ul class="toc-sublist">
+                <li><a class="toc-link" href="#reading-observations">Observations</a></li>
+              </ul>
+            </li>
+            <li><a class="toc-link" href="#visualizations">Visualizations</a></li>
           </ul>
-          <h2 class="page-list-title book-pages-list-title">Book pages</h2>
-          <ol id="page-list"></ol>
         </nav>
       </aside>
 
@@ -57,10 +68,9 @@
             <p>Again like me, Amy reads the first few pages of a book when she is unsure about it, and she checks the back cover and inner sleeve first. I kept these behaviors in mind as I searched for human traces in the books.</p>
           </section>
           <section class="bookstore-subsection" id="first-traces" aria-labelledby="first-traces-heading">
-            <h2 id="first-traces-heading">Human Traces Before The Register</h2>
-            <p>Following Amy's browsing habits, I began looking through the book for marks and objects that previous readers may have left behind. Each trace offers a small clue about the book's journey from one reader to another.</p>
+            <h2 id="first-traces-heading">Human Traces Before the Register</h2>
+            <p>For my analysis I used the following materials for the following reasons:</p>
              <section class="bookstore-subsection" id="materials-and-reasons" aria-labelledby="materials-heading">
-            <h2 id="materials-heading">Materials and Reasons</h2>
             <table class="materials-table">
               <thead>
                 <tr>
@@ -84,6 +94,7 @@
               </tbody>
             </table>
           </section>
+          <p>I turned off the lights then I flipped through each page with the microfiber gloves, shining the UV light to see if I could identify any human traces. While I was not able to capture the human traces in the photo, I was able to note them in a table below. </p>
 
             <table class="trace-table">
               <thead>
@@ -129,27 +140,103 @@
                   <td>Bottom Right</td>
                   <td>Mark as if paper was scratched</td>
                 </tr>
-                <tr>
-                  <td>79</td>
-                  <td>Bottom right</td>
-                  <td>Orange/red mark</td>
-                </tr>
               </tbody>
             </table>
           </section>
+          <section class="bookstore-subsection" id="observations" aria-labelledby="observations-heading">
+            <h2 id="observations-heading">Observations</h2>
+          </section>
         </section>
-        <p>[Observations]</p>
-        <section class="reader" id="book-pages" aria-label="Book reader">
-          <article class="book-page" aria-live="polite">
-            <p class="page-kicker" id="page-kicker"></p>
-            <h1 id="page-title"></h1>
-            <div class="page-content" id="page-content"></div>
-            <nav class="page-controls" aria-label="Page navigation">
-              <button id="previous-page" type="button">← Previous</button>
-              <span id="page-status"></span>
-              <button id="next-page" type="button">Next →</button>
-            </nav>
-          </article>
+        <h1 id="the-reader-heading">Location 2: The Reading</h1>
+        <p>After analyzing human traces found on the book from the bookstore, I went ahead and read the book myself. I did not do this reading with the microfiber gloves on. I note the my human traces I found in the table below: </p>
+        <table class="trace-table">
+          <thead>
+            <tr>
+              <th scope="col">Page Number</th>
+              <th scope="col">Placement</th>
+              <th scope="col">Mark</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>7</td>
+              <td>Top Right</td>
+              <td>Faint wet-like blob</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>Third stanza, underlined</td>
+              <td>Yellow smear</td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>First stanza</td>
+              <td>Pencil annotation</td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>First stanza; Top Right</td>
+              <td>Pencil annotation; Brown dots</td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>Top Right</td>
+              <td>Brown dots</td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>Fourth stanza</td>
+              <td>Pencil annotation</td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>Fifth stanza</td>
+              <td>Metamorphosis underlined</td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>First line</td>
+              <td>Pencil annotation</td>
+            </tr>
+            <tr>
+              <td>29</td>
+              <td>Third stanza; Fourth stanza</td>
+              <td>Orange dot; Faint orange streak</td>
+            </tr>
+            <tr>
+              <td>31</td>
+              <td>Top Right Corner</td>
+              <td>Puppy-dog corner crease</td>
+            </tr>
+            <tr>
+              <td>43</td>
+              <td>Whole poem</td>
+              <td>Pencil annotation</td>
+            </tr>
+          </tbody>
+        </table>
+        <section class="reader-subsection" id="reading-observations" aria-labelledby="reading-observations-heading">
+          <h2 id="reading-observations-heading">Observations</h2>
+        </section>
+        <section class="visualizations" id="visualizations" aria-labelledby="visualizations-heading">
+          <h1 id="visualizations-heading">Observations Across the Book</h1>
+          <p>Compare the traces found while browsing before the register with those found after reading. The page locations show that many recorded traces are near the beginning, though traces appear throughout the book.</p>
+          <fieldset class="stage-filter">
+            <legend>Show observations</legend>
+            <label><input type="radio" name="stage-filter" value="both" checked> Both</label>
+            <label><input type="radio" name="stage-filter" value="before"> Before the register</label>
+            <label><input type="radio" name="stage-filter" value="after"> After reading</label>
+          </fieldset>
+          <section class="visualization-card" aria-labelledby="page-chart-heading">
+            <h2 id="page-chart-heading">Where traces appear</h2>
+            <p>Each point represents one page mentioned in the observation tables. The multi-page records (12–13 and 15–16) are shown on each listed page.</p>
+            <div id="page-chart" class="chart" role="img" aria-label="Interactive comparison of traces by page and observation stage"></div>
+          </section>
+          <section class="visualization-card" aria-labelledby="type-chart-heading">
+            <h2 id="type-chart-heading">What kinds of traces were recorded?</h2>
+            <p>Categories are interpretive groupings of the written notes. A single record can contribute to more than one category when it describes different kinds of traces.</p>
+            <div id="type-chart" class="chart" role="img" aria-label="Interactive comparison of recorded trace categories"></div>
+          </section>
         </section>
 
         <footer class="site-footer">
