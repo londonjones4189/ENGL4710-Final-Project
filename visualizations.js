@@ -41,6 +41,13 @@ async function renderCharts(selection) {
   const selectedStage = stageLabels[selection];
   await Promise.all(charts.map(async ({ container, spec }) => {
     const filteredSpec = structuredClone(spec);
+    filteredSpec.config = {
+      ...filteredSpec.config,
+      legend: { ...filteredSpec.config?.legend, orient: "bottom", direction: "horizontal", columns: 2 },
+      title: { ...filteredSpec.config?.title, offset: 20 }
+    };
+    filteredSpec.encoding.color.scale.range = ["#ffd6e7", "#eaf0ff"];
+    filteredSpec.mark = { ...filteredSpec.mark, stroke: "#777", strokeWidth: 1 };
     if (selectedStage) {
       filteredSpec.data.values = filteredSpec.data.values.filter(
         (observation) => observation.stage === selectedStage
