@@ -203,6 +203,11 @@ a {
   background: var(--hot-pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='m14.5 14.5 5 5'/%3E%3C/svg%3E") center / 1.25rem no-repeat;
 }
 
+.analysis-heading::before {
+  background-color: #eaf0ff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3M7 16h10'/%3E%3C/svg%3E");
+}
+
 .trace-table {
   width: 100%;
   margin: 1rem 0;
@@ -244,7 +249,25 @@ a {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.5rem, 4vw, 3rem);
-  margin: 1rem 0 2rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.materials-instruction {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  font-style: italic;
+  text-align: center;
+}
+
+.materials-instruction::before {
+  content: "";
+  flex: 0 0 1.25rem;
+  height: 1.25rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23536a92' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5M12 8h.01'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .material-card {

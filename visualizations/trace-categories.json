@@ -9,8 +9,13 @@
   "data": {
     "values": [
       {
-        "category": "Stain / discoloration",
+        "category": "Food (suspected)",
         "count": 5,
+        "stage": "Before register"
+      },
+      {
+        "category": "Other stains / marks",
+        "count": 1,
         "stage": "Before register"
       },
       {
@@ -29,8 +34,13 @@
         "stage": "Before register"
       },
       {
-        "category": "Stain / discoloration",
-        "count": 5,
+        "category": "Food (suspected)",
+        "count": 4,
+        "stage": "After reading"
+      },
+      {
+        "category": "Other stains / marks",
+        "count": 1,
         "stage": "After reading"
       },
       {
@@ -89,7 +99,8 @@
       },
       "field": "category",
       "sort": [
-        "Stain / discoloration",
+        "Food (suspected)",
+        "Other stains / marks",
         "Writing / annotation",
         "Debris / foreign material",
         "Physical wear"
