@@ -135,7 +135,7 @@
         "trace_type": "Suspected food"
       },
       {
-        "mark": "Puppy-dog corner crease",
+        "mark": "Dog-ear crease",
         "page": 31,
         "reported_pages": "31",
         "stage": "After reading",
@@ -210,29 +210,13 @@
       ],
       "title": null,
       "type": "nominal"
-    },
-    "shape": {
-      "field": "trace_type",
-      "title": "Trace type",
-      "type": "nominal",
-      "scale": {
-        "domain": [
-          "Suspected food",
-          "Other traces"
-        ],
-        "range": [
-          "triangle-up",
-          "circle"
-        ]
-      }
     }
   },
   "height": 120,
   "mark": {
     "opacity": 0.85,
     "size": 110,
-    "type": "point",
-    "filled": true
+    "type": "circle"
   },
   "title": "Trace locations across the book",
   "width": 620

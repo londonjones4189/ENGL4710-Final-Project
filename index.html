@@ -36,6 +36,7 @@
             </li>
             <li><a class="toc-link" href="#visualizations">Visualizations</a></li>
             <li><a class="toc-link" href="#conclusions">Conclusions and Findings</a></li>
+            <li><a class="toc-link" href="#works-cited">Works Cited</a></li>
           </ul>
         </nav>
       </aside>
@@ -55,7 +56,7 @@
 
         <section class="bookstore" id="bookstore" aria-labelledby="bookstore-heading">
           <h1 id="bookstore-heading" class="stop-heading"><span class="stop-badge">Stop 1</span> The Bookstore</h1>
-          <p>To trace this journey, I have to start at the beginning: the strangers who picked up this exact copy of <cite>Give Me More to Immortalize</cite> before me. Tracking down every person who had wandered into Trident Booksellers &amp; Cafe would be impossible, so I needed a way to approach what I could not fully know. This dilemma brought me to Bennett, who argues that objects have a power of their own to act on us and that it takes some imagination to notice what in them exceeds our understanding. For my book, this meant using both context and imagination to understand where its traces might have come from. That gave me the idea to interview my good friend Amy about what she does when she picks up a book. Her answers became my guide for a first pass through the book, searching its pages for human traces, imagining their origins, and wondering how they impact the story.</p>
+          <p>To trace this journey, I have to start at the beginning: the strangers who picked up this exact copy of <cite>Give Me More to Immortalize</cite> before me. Tracking down every person who had wandered into Trident Booksellers &amp; Cafe would be impossible, so I needed a way to approach what I could not fully know. This dilemma brought me to Jane Bennett, who argues in <cite>Vibrant Matter: A Political Ecology of Things</cite> that objects have a power of their own to act on us and that it takes some imagination to notice what in them exceeds our understanding. For my book, this meant using both context and imagination to understand where its traces might have come from. That gave me the idea to interview my good friend Amy about what she does when she picks up a book. Her answers became my guide for a first pass through the book, searching its pages for human traces, imagining their origins, and wondering how they impact the story.</p>
           <section class="interview-section" id="interview-with-amy" aria-labelledby="interview-heading">
             <h2 id="interview-heading">Interview with Amy</h2>
             <a class="transcript-download" href="files/Interview%20with%20Amy%20Transcript.pdf" download="Interview with Amy Transcript.pdf">Full Transcript Here</a>
@@ -69,7 +70,7 @@
               <p class="interview-timestamp">[00:04:11] Amy:</p>
               <p>When I'm just browsing for a book, if I'm not going in to buy a specific title, I'll look at the back or the inner sleeve where the plot description is. Based on that, if I'm intrigued and immediately drawn to the book, I'll probably just buy it. But if I'm only slightly intrigued and not sure about it, I'll read the first few pages or the first chapter, depending on the length, especially if I have the time. When I'm browsing, I usually do.</p>
             </blockquote>
-            <p>If a book's title and cover check her boxes, Amy will read the back and inner sleeve, and if she is debating between a few books, she might even read the first few pages. I kept these in mind during my analysis of the book.</p>
+            <p>I kept these behaviors in mind during my analysis of the book.</p>
           </section>
           <section class="bookstore-subsection" id="bookstore-process" aria-labelledby="bookstore-process-heading">
             <h2 id="bookstore-process-heading">Process</h2>
@@ -109,7 +110,7 @@
                 </details>
               </div>
             </div>
-            <p class="materials-instruction">Click on an object above to see how I used it.</p>
+            <p class="interaction-instruction">Click on an object above to see how I used it.</p>
           </section>
           <section class="bookstore-subsection" id="first-traces" aria-labelledby="first-traces-heading">
             <h2 id="first-traces-heading" class="observation-heading analysis-heading">Analysis from the Bookstore</h2>
@@ -168,7 +169,7 @@
           </section>
         </section>
         <h1 id="the-reader-heading" class="stop-heading"><span class="stop-badge">Stop 2</span> My Reading</h1>
-        <p>After analyzing human traces found on the book from the bookstore, I went ahead and read the book myself. I did not do this reading with the microfiber gloves on. I note the my human traces I found in the table below: </p>
+        <p>After analyzing human traces found on the book from the bookstore, I went ahead and read the book myself. I did not do this reading with the microfiber gloves on. I noted the traces I found in the table below.</p>
         <section id="reading-analysis" aria-labelledby="reading-analysis-heading">
           <h2 id="reading-analysis-heading" class="observation-heading analysis-heading">Analysis from the Reading</h2>
         <table class="trace-table">
@@ -228,7 +229,7 @@
             <tr>
               <td>31</td>
               <td>Top Right Corner</td>
-              <td>Puppy-dog corner crease</td>
+              <td>Dog-ear crease</td>
             </tr>
             <tr>
               <td>43</td>
@@ -245,28 +246,34 @@
         </section>
         <section class="visualizations" id="visualizations" aria-labelledby="visualizations-heading">
           <h1 id="visualizations-heading">Visualizations</h1>
-          <p>Compare the traces found while browsing before the register with those found after reading. The page locations show that many recorded traces are near the beginning, though traces appear throughout the book.</p>
-          <fieldset class="stage-filter">
+          <p>To bring both rounds of analysis together, I created two visualizations to test the patterns I had noticed. My first hypothesis was that the strangers at the bookstore had read only the opening pages. My second was that food would account for the largest share of the marks.</p>
+          <fieldset class="stage-filter" aria-describedby="stage-filter-instruction">
             <legend>Show observations</legend>
             <label><input type="radio" name="stage-filter" value="both" checked><span>Both</span></label>
             <label><input type="radio" name="stage-filter" value="before"><span>The Bookstore</span></label>
             <label><input type="radio" name="stage-filter" value="after"><span>My Reading</span></label>
           </fieldset>
+          <p id="stage-filter-instruction" class="interaction-instruction">Select Both, The Bookstore, or My Reading to filter both charts.</p>
           <section class="visualization-card" aria-labelledby="page-chart-heading">
-            <h2 id="page-chart-heading">Where traces appear</h2>
-            <p>Each point represents one page mentioned in the observation tables. Triangles indicate suspected food traces; circles indicate other traces. The multi-page records (12–13 and 15–16) are shown on each listed page.</p>
+            <h2 id="page-chart-heading">Where do marks appear?</h2>
+            <p>The first visualization is a dot plot that tests my first hypothesis, which was that the strangers at the bookstore had read only the opening pages. Each dot represents a page with a recorded trace, separated into "The Bookstore" and "After reading." Before I read the book, the dots cluster between pages 1 and 16, with just one scratch-like mark on page 43. This supports my hypothesis and fits with Amy's tendency to read the first few pages before deciding on a book. After my reading, the dots continue through page 43, showing how differently a browse and a complete reading mark a book.</p>
             <div id="page-chart" class="chart" role="img" aria-label="Interactive comparison of traces by page and observation stage"></div>
           </section>
           <section class="visualization-card" aria-labelledby="type-chart-heading">
             <h2 id="type-chart-heading">What kinds of traces were recorded?</h2>
-            <p>Categories are interpretive groupings of the written notes. Suspected food includes the crumbs, which also appear under debris. A record can contribute to more than one category.</p>
+            <p>The second visualization is a grouped bar chart that tests my second hypothesis, which was that food would account for the largest share of the marks. It compares the traces from the bookstore and after my reading across four categories, which are food, ink/discoloration stains, writing/annotation, and physical wear. At the bookstore, food was by far the largest category, with five marks compared to one each for stains and wear. After my reading, writing and annotation took the lead with six marks because of my pencil notes, followed by food with four. Across both rounds, food totals nine marks, more than any other category, which supports my hypothesis.</p>
             <div id="type-chart" class="chart" role="img" aria-label="Interactive comparison of recorded trace categories"></div>
           </section>
         </section>
 
         <section class="conclusions" id="conclusions" aria-labelledby="conclusions-heading">
           <h1 id="conclusions-heading">Conclusions and Findings</h1>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p>After creating the visualizations, I noticed that each trace is a data point signaling the holder's interest. The marks left by strangers cluster within the first 16 pages, suggesting that most only sampled the first few poems. My pencil marks, on the other hand, show where my interest peaked and how it continued throughout the poems. The origins of the marks based on my assumptions and imagination also reveal how the book became part of their everyday experiences, such as snacking or browsing. Each mark captures a small moment shared between the book and the person holding it, and the traces that hold these moments will travel on. After this class, I will most likely pass the book to a friend or donate it. Either way, my traces and those of the strangers before me will remain on the pages of <cite>Give Me More to Immortalize</cite>. The book will carry proof of our interest and of its impact on each of us, and that is the answer to how you can change a story. Simply by holding it, you change it, because every trace we leave becomes part of what the next reader encounters and a signal of the impact it could have on them.</p>
+        </section>
+
+        <section class="works-cited" id="works-cited" aria-labelledby="works-cited-heading">
+          <h1 id="works-cited-heading">Works Cited</h1>
+          <p>Bennett, Jane. <cite>Vibrant Matter: A Political Ecology of Things.</cite> Duke UP, 2010.</p>
         </section>
 
       </main>
